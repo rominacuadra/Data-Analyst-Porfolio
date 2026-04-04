@@ -20,7 +20,11 @@ Here you will find a collection of my data analysis projects, each documented wi
 
 - **Personal Finance vs Inflation (2024–2025)**  
   *Excel dashboards, Python scripts, and narrative playbook comparing personal expenses with official CPI data.*  
-  [View Repository](https://github.com/rominacuadra/personal-finance-vs-inflation)  
+  [View Repository](https://github.com/rominacuadra/personal-finance-vs-inflation)
+
+- **Movie Investment Data Pipeline**  
+  *End-to-end ETL process using Python (Pandas). Resolved critical column-shifting issues caused by non-standard delimiters, implemented SQL-ready schema normalization (snake_case), and performed comprehensive data type casting for financial metrics.* 
+  [View Repository](https://github.com/rominacuadra/Limpieza-de-Dataset-de-Peliculas-con-Python)
 
 - **More projects coming soon...**
 
